@@ -1,0 +1,32 @@
+{
+  "total_colinear_reads": 15644417,
+  "near_exon_excluded": 8276,
+  "BOTH_UU_UA": {
+    "distinct": 124,
+    "reads": 170,
+    "distinct_mh_le1": 14,
+    "distinct_per_M_colin": 7.926,
+    "mh_le1_per_M_colin": 0.895
+  },
+  "ONE_UG": {
+    "distinct": 83,
+    "reads": 89,
+    "distinct_mh_le1": 63,
+    "distinct_per_M_colin": 5.305,
+    "mh_le1_per_M_colin": 4.027
+  },
+  "CONTROL_NONRNL": {
+    "distinct": 320,
+    "reads": 403,
+    "distinct_mh_le1": 196,
+    "distinct_per_M_colin": 20.455,
+    "mh_le1_per_M_colin": 12.528
+  },
+  "OTHER": {
+    "distinct": 620,
+    "reads": 780,
+    "distinct_mh_le1": 332,
+    "distinct_per_M_colin": 39.631,
+    "mh_le1_per_M_colin": 21.222
+  }
+}

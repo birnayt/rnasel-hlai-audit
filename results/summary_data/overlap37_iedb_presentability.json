@@ -1,0 +1,30 @@
+{
+  "Calu-3 (PXD041578)": {
+    "junc_total": 34,
+    "junc_strong": 7,
+    "junc_weak": 21,
+    "pep_strong": 8,
+    "pep_weak": 38
+  },
+  "A375 (PXD036559)": {
+    "junc_total": 34,
+    "junc_strong": 9,
+    "junc_weak": 20,
+    "pep_strong": 11,
+    "pep_weak": 35
+  },
+  "ECN90 (PXD045265)": {
+    "junc_total": 34,
+    "junc_strong": 12,
+    "junc_weak": 22,
+    "pep_strong": 17,
+    "pep_weak": 38
+  },
+  "A549 (PXD009935)": {
+    "junc_total": 34,
+    "junc_strong": 13,
+    "junc_weak": 24,
+    "pep_strong": 19,
+    "pep_weak": 48
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "wt": {
+    "total_colinear_reads": 28849299,
+    "near_exon_excluded": 22519,
+    "BOTH_UU_UA": {
+      "distinct": 1847,
+      "reads": 2231,
+      "distinct_mh_le1": 770,
+      "distinct_per_M_colin": 64.022,
+      "reads_per_M_colin": 77.333,
+      "mh_le1_per_M_colin": 26.69
+    },
+    "ONE_UG": {
+      "distinct": 1005,
+      "reads": 1083,
+      "distinct_mh_le1": 924,
+      "distinct_per_M_colin": 34.836,
+      "reads_per_M_colin": 37.54,
+      "mh_le1_per_M_colin": 32.029
+    },
+    "CONTROL_NONRNL": {
+      "distinct": 544,
+      "reads": 861,
+      "distinct_mh_le1": 203,
+      "distinct_per_M_colin": 18.857,
+      "reads_per_M_colin": 29.845,
+      "mh_le1_per_M_colin": 7.037
+    },
+    "OTHER": {
+      "distinct": 1233,
+      "reads": 1687,
+      "distinct_mh_le1": 657,
+      "distinct_per_M_colin": 42.739,
+      "reads_per_M_colin": 58.476,
+      "mh_le1_per_M_colin": 22.774
+    }
+  },
+  "rlko": {
+    "total_colinear_reads": 50817595,
+    "near_exon_excluded": 27899,
+    "BOTH_UU_UA": {
+      "distinct": 244,
+      "reads": 580,
+      "distinct_mh_le1": 8,
+      "distinct_per_M_colin": 4.801,
+      "reads_per_M_colin": 11.413,
+      "mh_le1_per_M_colin": 0.157
+    },
+    "ONE_UG": {
+      "distinct": 71,
+      "reads": 87,
+      "distinct_mh_le1": 46,
+      "distinct_per_M_colin": 1.397,
+      "reads_per_M_colin": 1.712,
+      "mh_le1_per_M_colin": 0.905
+    },
+    "CONTROL_NONRNL": {
+      "distinct": 844,
+      "reads": 1241,
+      "distinct_mh_le1": 310,
+      "distinct_per_M_colin": 16.608,
+      "reads_per_M_colin": 24.421,
+      "mh_le1_per_M_colin": 6.1
+    },
+    "OTHER": {
+      "distinct": 1108,
+      "reads": 1744,
+      "distinct_mh_le1": 407,
+      "distinct_per_M_colin": 21.803,
+      "reads_per_M_colin": 34.319,
+      "mh_le1_per_M_colin": 8.009
+    }
+  },
+  "enrichment_wt_vs_rlko": {
+    "BOTH_UU_UA": {
+      "fc_all": 13.335,
+      "fc_mh_le1": 170.0
+    },
+    "ONE_UG": {
+      "fc_all": 24.936,
+      "fc_mh_le1": 35.391
+    },
+    "CONTROL_NONRNL": {
+      "fc_all": 1.135,
+      "fc_mh_le1": 1.154
+    },
+    "OTHER": {
+      "fc_all": 1.96,
+      "fc_mh_le1": 2.844
+    }
+  },
+  "wt_only_both_uu_ua_distinct": 1827,
+  "wt_only_both_uu_ua_ge2reads": 105,
+  "wt_only_both_uu_ua_mh_le1": 770,
+  "wt_only_one_ug_distinct": 1000,
+  "ctrl_nonrnl_distinct": 1310,
+  "ctrl_rlko_distinct": 244,
+  "top_genes": {
+    "EEF1A1": 24,
+    "EIF4G2": 12,
+    "FAT1": 10,
+    "ITGB1": 10,
+    "FTL": 9,
+    "RPLP1": 8,
+    "AHNAK": 8,
+    "CYP24A1": 8,
+    "MAP1B": 8,
+    "RPS24": 7,
+    "ALDH1A1": 7,
+    "TRAM1": 7,
+    "FLNA": 7,
+    "RPL27A": 6,
+    "RPLP0": 6
+  }
+}

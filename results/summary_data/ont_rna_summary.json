@@ -1,0 +1,48 @@
+{
+  "alns_25a": 3926076,
+  "alns_mock": 3531034,
+  "BOTH_UU_UA": {
+    "all_25a": 1643,
+    "all_mock": 484,
+    "fc_all": 3.053,
+    "uniq_25a": 1578,
+    "uniq_mock": 419,
+    "uniq_mh_le1_25a": 579,
+    "uniq_mh_le1_mock": 88,
+    "fc_uniq_mh_le1": 5.918
+  },
+  "ONE_UG": {
+    "all_25a": 972,
+    "all_mock": 325,
+    "fc_all": 2.69,
+    "uniq_25a": 950,
+    "uniq_mock": 303,
+    "uniq_mh_le1_25a": 816,
+    "uniq_mh_le1_mock": 249,
+    "fc_uniq_mh_le1": 2.947
+  },
+  "OTHER": {
+    "all_25a": 10152,
+    "all_mock": 9081,
+    "fc_all": 1.005,
+    "uniq_25a": 9438,
+    "uniq_mock": 8367,
+    "uniq_mh_le1_25a": 6830,
+    "uniq_mh_le1_mock": 6026,
+    "fc_uniq_mh_le1": 1.019
+  },
+  "CONTROL_NONRNL": {
+    "all_25a": 19042,
+    "all_mock": 18734,
+    "fc_all": 0.914,
+    "uniq_25a": 17538,
+    "uniq_mock": 17230,
+    "uniq_mh_le1_25a": 14852,
+    "uniq_mh_le1_mock": 14558,
+    "fc_uniq_mh_le1": 0.918
+  },
+  "burke_wt_only_n": 1827,
+  "burke_overlap_25a": 38,
+  "burke_overlap_mock": 1,
+  "burke_overlap_25a_excl": 37
+}

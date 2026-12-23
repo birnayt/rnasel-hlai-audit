@@ -1,0 +1,51 @@
+[
+  {
+    "seq": "AILGARGKAI",
+    "b_matched": [
+      2,
+      6,
+      7,
+      8
+    ],
+    "y_matched": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "n_bonds": 9,
+    "jpos_in_pep": 3,
+    "junc_left_covered": true,
+    "junc_right_covered": true,
+    "n_matched_peaks": 8,
+    "median_frag_ppm": 3.927062798650981,
+    "tic_explained_pct": 37.88790386512562,
+    "filename": "FL1100_IPP132_R1_INFa_odd.mgf",
+    "scan": "index=9034",
+    "proteins": "RNL_INFRAME_HDLBP_3559_3634_r1"
+  },
+  {
+    "seq": "TTTAFLLLSRT",
+    "b_matched": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "y_matched": [
+      5,
+      6,
+      7
+    ],
+    "n_bonds": 10,
+    "jpos_in_pep": 5,
+    "junc_left_covered": true,
+    "junc_right_covered": true,
+    "n_matched_peaks": 8,
+    "median_frag_ppm": 5.231200621065224,
+    "tic_explained_pct": 19.539890332147046,
+    "filename": "FL1100_IPP132_R1_INFa_even.mgf",
+    "scan": "index=5114",
+    "proteins": "RNL_INFRAME_MT-ND2_647_680_r1"
+  }
+]

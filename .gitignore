@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+cache/
+.venv/
+*.raw
+*.mzML
+*.mgf
+*.sra
+*.fastq.gz
+*.bam
+*.fasta
+*.gtf.gz
+*.zip
