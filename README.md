@@ -1,11 +1,14 @@
 # rnasel-hlai-audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25582314.svg)](https://doi.org/10.5281/zenodo.25582314)
+
 **Independent proteogenomic evaluation of RNase L-derived chimeric mRNA junctions across two orthogonal RNA sequencing technologies (`PRJNA510831` Illumina and `PRJNA1269731` Nanopore Direct RNA) and four paired human HLA-I immunopeptidomics cohorts (`PXD041578`, `PXD036559`, `PXD045265`, and `PXD009935`; `16,036` canonical 1% FDR peptides).**
 
 - **Author:** Lucas Farias Rodrigues (`birnayt`), ORCID [0009-0006-5816-4771](https://orcid.org/0009-0006-5816-4771) | Correspondence: `research@birnayt.com`
+- **Zenodo Archive (DOI):** [10.5281/zenodo.25582314](https://doi.org/10.5281/zenodo.25582314)
 - **Manuscript:** [MANUSCRIPT.md](MANUSCRIPT.md) | [MANUSCRIPT.pdf](MANUSCRIPT.pdf)
 - **License:** MIT (code); CC BY 4.0 (manuscript, figures, derived summary tables)
-- **Prior companion audits:** Study 4A-v2 (`birnayt/io-sc-loco-benchmark`, [Zenodo 10.5281/zenodo.25548308](https://doi.org/10.5281/zenodo.25548308)), Study 4B-A (`birnayt/erfad-structural-audit`, [Zenodo 10.5281/zenodo.25575661](https://doi.org/10.5281/zenodo.25575661)), Study 4B-B (`birnayt/mc38-scrna-io-audit`, [Zenodo 10.5281/zenodo.25575724](https://doi.org/10.5281/zenodo.25575724)), and Study 6 (`birnayt/sc-audit`)
+- **Prior companion audits:** Study 4A-v2 (`birnayt/io-sc-loco-benchmark`, [Zenodo 10.5281/zenodo.25548308](https://doi.org/10.5281/zenodo.25548308)), Study 4B-A (`birnayt/erfad-structural-audit`, [Zenodo 10.5281/zenodo.25575661](https://doi.org/10.5281/zenodo.25575661)), Study 4B-B (`birnayt/mc38-scrna-io-audit`, [Zenodo 10.5281/zenodo.25575724](https://doi.org/10.5281/zenodo.25575724)), and Study 6 (`birnayt/sc-audit`, [Zenodo 10.5281/zenodo.25582310](https://doi.org/10.5281/zenodo.25582310))
 
 ## Headline Findings
 

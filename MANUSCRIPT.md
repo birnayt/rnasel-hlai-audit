@@ -4,6 +4,7 @@
 **Correspondence:** `research@birnayt.com`  
 **Date:** 2026-12-23  
 **Repository:** https://github.com/birnayt/rnasel-hlai-audit  
+**Zenodo Archive (DOI):** [10.5281/zenodo.25582314](https://doi.org/10.5281/zenodo.25582314)  
 **License:** MIT (code); CC BY 4.0 (manuscript, figures, derived summary tables)
 
 ## Abstract

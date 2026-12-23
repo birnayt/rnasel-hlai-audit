@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this audit, database pipeline, or forensic MS2 analysis, please cite this work."
 title: "Independent Proteogenomic Evaluation of RNase L-Derived Chimeric mRNA Junctions Across Four Human HLA-I Immunopeptidomics Cohorts"
 version: 1.0.0
+doi: "10.5281/zenodo.25582314"
 date-released: 2026-12-23
 license: MIT
 authors:
